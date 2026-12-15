@@ -1,0 +1,4 @@
+interface:
+  display_name: "a-q-a Extract"
+  short_description: "Extract passages, notes and tables from public web pages"
+  default_prompt: "Use $a-q-a-extract to find the relevant passage and any exceptions on this public page."
