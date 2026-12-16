@@ -1,5 +1,9 @@
 # a-q-a Extract
 
+## 88.8% fewer input tokens for three page lookups
+
+**10,067 tokens of full-page text → 1,132 tokens of extracted JSON.** We tested the published Python skill on museum hours, backup exceptions and postal rates. This comparison covers page content only. Total chat usage and billing vary. [Measurement details in Japanese](STORY.md#python)
+
 A Codex skill that reads one public HTTPS page and returns relevant passages, nearby notes or table rows with their labels. A closing time and a last-admission time can differ. The aim is to keep both in view without sending an entire page to the model.
 
 [日本語](README.md) · [Skill source](skills/a-q-a-extract) · [Download ZIP](https://github.com/a-q-a/a-q-a-skills/releases/latest/download/a-q-a-extract.zip)

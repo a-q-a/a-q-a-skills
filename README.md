@@ -1,5 +1,9 @@
 # a-q-a Skills
 
+## ページ読み取りの入力トークンを88.8%削減
+
+**全文 10,067 → 抽出後 1,132 トークン**。博物館の最終入場、バックアップの例外、郵便料金を調べた3ページの合計です。配布中のPython版で測定しました。会話全体や利用料金の削減率は含みません。[測定条件と内訳](STORY.md#python)
+
 AIにWebページを読んでもらうとき、知りたいのは「何時まで入れる？」のひと言だったりします。そんな調べ物を手伝う、小さなスキルをここに置いていきます。
 
 **[a-q-a Extract](skills/a-q-a-extract)** · [スキル単体のZIP](https://github.com/a-q-a/a-q-a-skills/releases/latest/download/a-q-a-extract.zip) · [開発の記録](STORY.md) · [English](README.en.md)
